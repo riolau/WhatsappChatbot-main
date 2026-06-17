@@ -25,4 +25,8 @@ wheels/
 .idea/
 *.swp
 *.swo
+.DS_Store
+debug_*.bin
+debug_*.mp3
+www.d2place.com/
 
